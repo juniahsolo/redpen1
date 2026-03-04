@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redpen | AI Grading Assistant</title>
+    <meta name="description"
+        content="Redpen is an AI assistant that helps professors and teachers grade faster and give students personalized feedback.">
+
+    <!-- Google Fonts: Cousine -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cousine:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Top Banner (Scrolls away) -->
+    <div class="top-banner">
+        <span>🚀 Join the waitlist for early access! We are launching soon.</span>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🖍️</span> Redpen
+            </a>
+            <div class="nav-links">
+                <a href="#problem">The Problem</a>
+                <a href="#solution">Features</a>
+                <a href="#how-it-works">How it Works</a>
+            </div>
+            <a href="#cta" class="btn btn-primary">Get Started</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="badge">Education's Biggest Problem, Solved</div>
+                <h1>Reclaim Your Time.<br><span class="highlight">Supercharge Feedback.</span></h1>
+                <p>Instructor time is taken away from students by endless grading. Students aren't given nearly enough
+                    actionable feedback. Redpen is the AI assistant that changes that.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary btn-large">Try Redpen Today</a>
+                    <a href="#solution" class="btn btn-secondary btn-large">See How It Works</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="card interactive-card" id="hero-card">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="card-title">essay_draft_v2.docx</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="student-text">The fall of the Roman Empire was caused by bad leaders and also they
+                            lost battles.</p>
+                        <div class="ai-feedback typing">
+                            <span class="ai-badge">Redpen AI</span>
+                            <p>Good start! However, "bad leaders" is vague. Could you provide specific examples of
+                                political instability? Also, consider economic factors.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative background elements -->
+                <div class="deco-shape shape-1"></div>
+                <div class="deco-shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="problem" class="problem-section">
+            <div class="section-header">
+                <h2>The Status Quo is <span class="strike">Broken</span></h2>
+                <p>Teachers are overworked. Students are under-served.</p>
+            </div>
+            <div class="grid">
+                <div class="card problem-card">
+                    <div class="card-icon">⏳</div>
+                    <h3>Lost Time</h3>
+                    <p>Professors and teachers spend countless hours grading repetitive assignments, taking time away
+                        from actual teaching and mentoring.</p>
+                </div>
+                <div class="card problem-card">
+                    <div class="card-icon">📉</div>
+                    <h3>Generic Feedback</h3>
+                    <p>Due to time constraints, students often receive just a letter grade or generic comments, missing
+                        out on the personalized insights they need to grow.</p>
+                </div>
+                <div class="card problem-card">
+                    <div class="card-icon">😓</div>
+                    <h3>Burnout</h3>
+                    <p>The endless cycle of marking leads to educator burnout, reducing the quality of education across
+                        the board.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section id="solution" class="solution-section">
+            <div class="section-header">
+                <h2>Enter <span class="highlight">Redpen</span></h2>
+                <p>Your intelligent teaching assistant.</p>
+            </div>
+
+            <div class="feature-showcase">
+                <div class="feature-text">
+                    <h3>Lightning Fast Grading</h3>
+                    <p>Redpen instantly analyzes student submissions against your rubrics. It handles the heavy lifting
+                        of initial assessment, allowing you to focus on high-level review.</p>
+                    <ul class="feature-list">
+                        <li>✅ Read handwritten or typed assignments</li>
+                        <li>✅ Compare against custom rubrics</li>
+                        <li>✅ Flag academic integrity concerns</li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <div class="card stat-card">
+                        <div class="stat-number">10x</div>
+                        <div class="stat-label">Faster Grading Turnaround</div>
+                        <div class="progress-container">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-showcase reverse">
+                <div class="feature-text">
+                    <h3>Deep, Personalized Feedback</h3>
+                    <p>Students learn best when they know exactly what to improve. Redpen generates detailed,
+                        constructive, and encouraging feedback tailored to each student's specific mistakes and
+                        strengths.</p>
+                </div>
+                <div class="feature-image">
+                    <div class="card feedback-demo">
+                        <div class="feedback-item">
+                            <span class="tag grammar">Grammar</span>
+                            <p>Consider rephrasing for clarity.</p>
+                        </div>
+                        <div class="feedback-item">
+                            <span class="tag structure">Structure</span>
+                            <p>Strong thesis statement. Ensure your body paragraphs trace back to this.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works Section -->
+        <section id="how-it-works" class="how-it-works-section">
+            <div class="section-header">
+                <h2><span class="highlight">How it Works</span></h2>
+                <p>A seamless grading experience from start to finish.</p>
+            </div>
+            <div class="how-it-works-content">
+                <!-- IMPORTANT: Please save your image as 'how-it-works.png' in the redpen folder -->
+                <img src="howitworks.jpeg" alt="How Redpen works workflow diagram" class="how-it-works-img">
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="cta-section">
+            <div class="cta-box card">
+                <h2>Ready to put down the red pen?</h2>
+                <p>Join the waitlist today and be the first to experience the future of grading.</p>
+                <form id="waitlist-form" class="waitlist-form">
+                    <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+                    <button type="submit" class="btn btn-primary">Join Waitlist</button>
+                </form>
+                <p class="success-message" id="success-message" style="display: none;">Thanks! We'll be in touch soon.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">🖍️</span> <strong>Redpen</strong>
+                <p>Solving education's biggest problem.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Redpen AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
